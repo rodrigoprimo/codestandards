@@ -1,5 +1,6 @@
 {
   "name": "packaged/codestandards",
+  "type": "phpcodesniffer-standard",
   "keywords": [
     "phpcs",
     "coding standard",
